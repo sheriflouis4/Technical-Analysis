@@ -1,0 +1,33 @@
+BDA400 A05 | Nine indicator tests
+PASS: SMA: known windows 
+PASS: EMA: hand-checkable seed and recurrence 
+PASS: MACD: all three series 
+PASS: Population stdev: independent sample-SD conversion 
+PASS: Population stdev: constant series 
+PASS: Linear regression: independent lm check 
+PASS: RSI: rising and falling series 
+PASS: RSI: flat series and warm-up 
+PASS: RSI: mixed seed per assignment 
+PASS: Crossover: up and down labels 
+PASS: Crossunder: event labels 
+PASS: Crossover: unequal length rejected 
+PASS: StochRSI: bounds and dimensions 
+PASS: StochRSI: short input handled 
+
+Actual A02 stock data | indicators and event-based rules
+PASS: AAPL SMA independent A02 comparison 
+PASS: AAPL MACD identity and RSI range 
+PASS: MSFT SMA independent A02 comparison 
+PASS: MSFT MACD identity and RSI range 
+PASS: GOOGL SMA independent A02 comparison 
+PASS: GOOGL MACD identity and RSI range 
+ Symbol Rows LatestClose    SMA20    EMA20    RSI14 PopulationSD RegressionSlope
+   AAPL 1508      271.86 275.4725 273.9826 45.64261     48.95880      -0.5759225
+   MSFT 1508      483.62 483.4130 485.7339 46.02354     98.89196       0.1389872
+  GOOGL 1508      313.00 312.2260 309.8105 56.86879     49.78345      -0.3390126
+ Buy Sell FilteredRows
+  17   17          147
+  17   17          118
+  16   15          187
+
+A05 EXECUTION COMPLETE: all checks passed.

@@ -1,0 +1,25 @@
+BDA400 A06 | Dashboard checks
+Executed: 2026-12-19 14:26:28.284683
+R version 4.6.2 (2026-10-29)
+PASS: AAPL Daily (1508 bars): OHLC, SMA, RSI, MACD and signal rules
+PASS: AAPL Weekly (314 bars): OHLC, SMA, RSI, MACD and signal rules
+PASS: AAPL Monthly (72 bars): OHLC, SMA, RSI, MACD and signal rules
+PASS: MSFT Daily (1508 bars): OHLC, SMA, RSI, MACD and signal rules
+PASS: MSFT Weekly (314 bars): OHLC, SMA, RSI, MACD and signal rules
+PASS: MSFT Monthly (72 bars): OHLC, SMA, RSI, MACD and signal rules
+PASS: GOOGL Daily (1508 bars): OHLC, SMA, RSI, MACD and signal rules
+PASS: GOOGL Weekly (314 bars): OHLC, SMA, RSI, MACD and signal rules
+PASS: GOOGL Monthly (72 bars): OHLC, SMA, RSI, MACD and signal rules
+PASS: plot built Daily Line with all three indicator layers
+PASS: plot built Daily Candlestick with all three indicator layers
+PASS: plot built Daily Area with all three indicator layers
+PASS: plot built Weekly Line with all three indicator layers
+PASS: plot built Weekly Candlestick with all three indicator layers
+PASS: plot built Weekly Area with all three indicator layers
+PASS: plot built Monthly Line with all three indicator layers
+PASS: plot built Monthly Candlestick with all three indicator layers
+PASS: plot built Monthly Area with all three indicator layers
+PASS: indicator and annotation switches off; price-only plot
+Data source test: Yahoo Finance | retrieved in this session
+AAPL data rows: 1508
+A06 PRE-LAUNCH CHECKS COMPLETE. Open dashboard and inspect controls.
